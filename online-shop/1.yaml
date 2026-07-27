@@ -10,7 +10,7 @@ spec:
     targetRevision: main
     path: online-shop
   destination:
-    server: https://172.31.29.136:33893
+    server: https://kubernetes.default.svc 
     namespace: default
   syncPolicy:
     automated:
